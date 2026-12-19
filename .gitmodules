@@ -1,0 +1,7 @@
+[submodule "modules/godotsteam"]
+	path = modules/godotsteam
+	url = https://codeberg.org/godotsteam/godotsteam
+	ignore = untracked
+[submodule "modules/voxel"]
+	path = modules/voxel
+	url = https://github.com/Zylann/godot_voxel
